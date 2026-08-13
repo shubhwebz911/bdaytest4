@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Aanya 🌻</title>
+<meta name="description" content="A little universe made just for Aanya's birthday" />
+
+<!-- Google Fonts: a handwritten script + elegant serif -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!-- LOADING SCREEN -->
+  <!-- Shown first while fonts/images load, then fades away -->
+  <!-- ============================================= -->
+  <div id="loading-screen">
+    <div class="loader-sunflower">🌻</div>
+    <p class="loader-text">gathering sunshine...</p>
+    <div class="progress-bar-track">
+      <div class="progress-bar-fill" id="progressBarFill"></div>
+    </div>
+  </div>
+
+  <!-- Custom cursor (desktop only, hidden automatically on touch devices via CSS) -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 1: LANDING / OPENING BUTTON -->
+  <!-- ============================================= -->
+  <section id="landing-screen">
+
+    <!-- Animated sky background -->
+    <div class="sky">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+      <div class="cloud cloud3"></div>
+    </div>
+
+    <!-- Sunflower field silhouettes -->
+    <div class="sunflower-field">
+      <span class="field-flower" style="left:5%;">🌻</span>
+      <span class="field-flower" style="left:15%;">🌻</span>
+      <span class="field-flower" style="left:25%;">🌻</span>
+      <span class="field-flower" style="left:35%;">🌻</span>
+      <span class="field-flower" style="left:45%;">🌻</span>
+      <span class="field-flower" style="left:55%;">🌻</span>
+      <span class="field-flower" style="left:65%;">🌻</span>
+      <span class="field-flower" style="left:75%;">🌻</span>
+      <span class="field-flower" style="left:85%;">🌻</span>
+      <span class="field-flower" style="left:95%;">🌻</span>
+    </div>
+
+    <!-- Sparkles + glowing particles container (populated by JS) -->
+    <div class="sparkle-container" id="landingSparkles"></div>
+
+    <!-- The one and only button -->
+    <div class="landing-content">
+      <p class="landing-kicker">a little universe, just for you</p>
+      <button id="openButton" class="open-button">
+        <span class="btn-ripple"></span>
+        Happy Birthday Aanya! 🌻
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- MAIN WEBSITE (hidden until button click) -->
+  <!-- ============================================= -->
+  <main id="main-site" class="hidden">
+
+    <!-- Global floating decor layer -->
+    <div class="floating-petals" id="floatingPetals"></div>
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <!-- Music toggle -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+      <span id="musicIcon">🔊</span>
+    </button>
+    <audio id="bgMusic" loop preload="auto">
+      <source src="assets/music/birthday-song.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Floating chat bubbles layer -->
+    <div class="chat-bubbles-layer" id="chatBubblesLayer"></div>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero" id="hero">
+      <div class="hero-glass glass-card">
+        <p class="hero-eyebrow">🌻 est. the day you were born 🌻</p>
+        <h1 class="hero-title">Happy 18th Birthday,<br><span class="script">Aanya</span></h1>
+        <p class="hero-sub">golden hour, sunflowers, and every good thing — all for you today.</p>
+        <div class="scroll-hint">
+          <span>scroll down</span>
+          <div class="scroll-arrow">↓</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="section gallery-section" id="gallery">
+      <h2 class="section-title">little moments</h2>
+      <p class="section-sub">a few of my favourite memories of us</p>
+
+      <div class="polaroid-grid">
+        <div class="polaroid rot1"><img loading="lazy" src="https://i.ibb.co/Y48cZ4mq/Whats-App-Image-2026-07-20-at-15-48-25-3.jpg" alt="Aanya memory 1"><p>✨ that day</p></div>
+        <div class="polaroid rot2"><img loading="lazy" src="https://i.ibb.co/x872c9sF/Whats-App-Image-2026-07-20-at-15-48-25-6.jpg" alt="Aanya memory 2"><p>🌻 sunshine</p></div>
+        <div class="polaroid rot3"><img loading="lazy" src="https://i.ibb.co/kVxHt4xS/Whats-App-Image-2026-07-20-at-15-48-25-8.jpg" alt="Aanya memory 3"><p>💛 always</p></div>
+        <div class="polaroid rot4"><img loading="lazy" src="https://i.ibb.co/6Jcs0FvF/Whats-App-Image-2026-07-20-at-15-48-25-9.jpg" alt="Aanya memory 4"><p>🌼 favourite</p></div>
+        <div class="polaroid rot5"><img loading="lazy" src="https://i.ibb.co/TBrrTczS/Whats-App-Image-2026-07-20-at-15-48-25-15.jpg" alt="Aanya memory 5"><p>✨ unforgettable</p></div>
+        <div class="polaroid rot6"><img loading="lazy" src="https://i.ibb.co/C3FMjwcb/Whats-App-Image-2026-07-20-at-15-48-25-5.jpg" alt="Aanya memory 6"><p>🌻 golden</p></div>
+        <div class="polaroid rot7"><img loading="lazy" src="https://i.ibb.co/b5C0dbx5/Whats-App-Image-2026-07-20-at-15-48-25-7.jpg" alt="Aanya memory 7"><p>💛 you</p></div>
+        <div class="polaroid rot8"><img loading="lazy" src="https://i.ibb.co/N63GBzbF/Whats-App-Image-2026-07-20-at-15-48-25-13.jpg" alt="Aanya memory 8"><p>🌼 forever</p></div>
+      </div>
+    </section>
+
+    <!-- ===================== LETTER ===================== -->
+    <section class="section letter-section" id="letter">
+      <h2 class="section-title">a little something for you</h2>
+      <p class="section-sub">click the envelope</p>
+
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front-left"></div>
+          <div class="envelope-front-right"></div>
+          <div class="envelope-seal">🌻</div>
+        </div>
+
+        <div class="letter-paper" id="letterPaper">
+          <div class="letter-text" id="letterText"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECRET SUNFLOWER ===================== -->
+    <section class="section secret-section">
+      <p class="secret-hint">psst... there's a little secret hiding on this page 🤫</p>
+      <span class="secret-sunflower" id="secretSunflower">🌻</span>
+      <div class="secret-message hidden" id="secretMessage">
+        Damn you found this, its just another reminder of why you're the BESTEST person in the world!!!!!
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <p>made with 💛 for the sunflower girl</p>
+      <p class="footer-small">— Shubham</p>
+    </footer>
+  </main>
+
+  <!-- Confetti canvas, sits above everything -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
